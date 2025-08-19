@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vaccination.API", "Vaccination.API\Vaccination.API.csproj", "{A14849AF-F3E6-4399-98F4-F84BC39E1B39}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A14849AF-F3E6-4399-98F4-F84BC39E1B39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A14849AF-F3E6-4399-98F4-F84BC39E1B39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A14849AF-F3E6-4399-98F4-F84BC39E1B39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A14849AF-F3E6-4399-98F4-F84BC39E1B39}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {97BB65FE-4D0E-430A-A804-47C34EC30FC1}
+	EndGlobalSection
+EndGlobal
