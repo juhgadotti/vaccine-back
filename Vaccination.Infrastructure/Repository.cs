@@ -6,8 +6,8 @@ using System.Linq.Expressions;
 using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
-using Vaccine.Domain.Entities;
-using Vaccine.Domain.Interfaces;
+using Vaccination.Domain.Entities;
+using Vaccination.Domain.Interfaces;
 using Vaccination.Infrastructure.Contexts;
 
 namespace Vaccination.Infrastructure
