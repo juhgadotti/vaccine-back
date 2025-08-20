@@ -5,6 +5,7 @@ using Vaccination.Infrastructure;
 using MediatR;
 using FluentValidation;
 using Vaccination.Domain.Interfaces;
+using Vaccination.Application.Commands;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -27,7 +28,7 @@ builder.Services.AddCors(options =>
 
 builder.Services.AddMediatR(cfg =>
 {
-    
+    cfg.AddOpenRequestPreProcessor(typeof(ValidationBehavior<>));
     cfg.RegisterServicesFromAssemblyContaining<RegisterUserCommand>();
 });
 
@@ -38,6 +39,7 @@ builder.Services.AddDbContext<VaccineContext>(options =>
 
 builder.Services.AddTransient<IRepository, Repository>();
 
+builder.Services.AddValidatorsFromAssembly(typeof(RegisterVaccineCommandValidator).Assembly);
 
 //builder.Services.AddTransient(typeof(IPipelineBehavior<,>), typeof(ValidationBehavior<,>));
 
