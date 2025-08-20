@@ -25,6 +25,12 @@ namespace Vaccination.Api.Controllers
 
             return Ok(vaccinationList);
         }
-        
+
+        [HttpDelete]
+        [Route("{id:long}")]
+        public void Delete(long id)
+        {
+            Mediator.Send(new DeleteVaccinationCommand() { VaccinationId = id });
+        }
     }
 }
