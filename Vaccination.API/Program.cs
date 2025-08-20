@@ -25,6 +25,12 @@ builder.Services.AddCors(options =>
 });
 });
 
+builder.Services.AddMediatR(cfg =>
+{
+    
+    cfg.RegisterServicesFromAssemblyContaining<RegisterUserCommand>();
+});
+
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
 
 builder.Services.AddDbContext<VaccineContext>(options =>
