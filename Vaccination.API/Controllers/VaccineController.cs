@@ -18,6 +18,12 @@ namespace Vaccination.Api.Controllers
             return Created();
         }
 
-       
+        [HttpGet]
+        [Route("")]
+        public async Task<IActionResult> List()
+        {
+            var vaccineList = await Mediator.Send(new ListVaccineCommand());
+            return Ok(vaccineList);
+        }
     }
 }
