@@ -17,6 +17,14 @@ namespace Vaccination.Api.Controllers
             return Ok();
         }
 
+        [HttpGet]
+        [Route("{id:long}")]
+        public async Task<IActionResult> List(long id)
+        {
+            var vaccinationList = await Mediator.Send(new ListUserVaccinationCommand() { UserId = id });
+
+            return Ok(vaccinationList);
+        }
         
     }
 }

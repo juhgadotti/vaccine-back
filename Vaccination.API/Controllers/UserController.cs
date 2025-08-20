@@ -19,6 +19,13 @@ namespace Vaccination.Api.Controllers
             return Ok();
         }
 
+        [HttpGet]
+        [Route("{id:long}")]
+        public async Task<IActionResult> GetUser(long id)
+        {
+            var user = await Mediator.Send(new GetUserCommand { UserId = id });
+            return Ok(user);
+        }
 
         [HttpGet]
         [Route("")]
@@ -28,6 +35,13 @@ namespace Vaccination.Api.Controllers
             return Ok(userList);
         }
 
+        [HttpGet]
+        [Route("list")]
+        public async Task<IActionResult> ListUserView()
+        {
+            var userList = await Mediator.Send(new ListUserViewCommand());
+            return Ok(userList);
+        }
 
     }
 }
