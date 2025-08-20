@@ -24,4 +24,8 @@
     <ProjectReference Include="..\Vaccination.Domain\Vaccination.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Contexts\" />
+  </ItemGroup>
+
 </Project>

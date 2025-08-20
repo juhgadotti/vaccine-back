@@ -21,4 +21,11 @@
     <ProjectReference Include="..\Vaccination.Infrastructure\Vaccination.Infrastructure.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Commands\" />
+    <Folder Include="Handlers\" />
+    <Folder Include="Behaviors\" />
+    <Folder Include="Validators\" />
+  </ItemGroup>
+
 </Project>
