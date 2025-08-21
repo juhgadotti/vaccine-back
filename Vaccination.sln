@@ -5,6 +5,12 @@ VisualStudioVersion = 17.11.35303.130
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vaccination.API", "Vaccination.API\Vaccination.API.csproj", "{A14849AF-F3E6-4399-98F4-F84BC39E1B39}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vaccination.Application", "Vaccination.Application\Vaccination.Application.csproj", "{0BD17161-D544-4B4E-8C37-A4A1F69CC435}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vaccination.Domain", "Vaccination.Domain\Vaccination.Domain.csproj", "{FCC0F1C5-5CE1-41F7-BD9A-A0F49F28A593}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vaccination.Infrastructure", "Vaccination.Infrastructure\Vaccination.Infrastructure.csproj", "{B9BB6F9E-DEC4-4127-9026-46CC7646E7FF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +21,18 @@ Global
 		{A14849AF-F3E6-4399-98F4-F84BC39E1B39}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A14849AF-F3E6-4399-98F4-F84BC39E1B39}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A14849AF-F3E6-4399-98F4-F84BC39E1B39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0BD17161-D544-4B4E-8C37-A4A1F69CC435}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BD17161-D544-4B4E-8C37-A4A1F69CC435}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BD17161-D544-4B4E-8C37-A4A1F69CC435}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BD17161-D544-4B4E-8C37-A4A1F69CC435}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCC0F1C5-5CE1-41F7-BD9A-A0F49F28A593}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCC0F1C5-5CE1-41F7-BD9A-A0F49F28A593}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCC0F1C5-5CE1-41F7-BD9A-A0F49F28A593}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCC0F1C5-5CE1-41F7-BD9A-A0F49F28A593}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9BB6F9E-DEC4-4127-9026-46CC7646E7FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9BB6F9E-DEC4-4127-9026-46CC7646E7FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9BB6F9E-DEC4-4127-9026-46CC7646E7FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9BB6F9E-DEC4-4127-9026-46CC7646E7FF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
