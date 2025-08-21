@@ -14,7 +14,7 @@ namespace Vaccination.Infrastructure.Contexts
         {
             var optionsBuilder = new DbContextOptionsBuilder<VaccineContext>();
 
-            optionsBuilder.UseNpgsql("Host=db.cftsuujkncythpasfuia.supabase.co;Port=5432;Database=postgres;Username=postgres;Password=testpassswordwillbechangedlater;SSL Mode=Disable;Trust Server Certificate=true");
+            optionsBuilder.UseNpgsql("");
 
             return new VaccineContext(optionsBuilder.Options);
         }
